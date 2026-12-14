@@ -1,0 +1,332 @@
+{
+  "accounts": [
+    {
+      "id": "acc-1",
+      "bankName": "بانک ملت",
+      "accountTitle": "حساب اصلی حقوق و مخارج",
+      "accountNumber": "4829104821",
+      "cardNumber": "6104337819204815",
+      "iban": "IR820120000000004829104821",
+      "initialBalance": 42500000,
+      "createdAtJalali": "1405/01/05"
+    },
+    {
+      "id": "acc-2",
+      "bankName": "بانک سامان",
+      "accountTitle": "حساب پس‌انداز و پروژه‌ها",
+      "accountNumber": "84209184721",
+      "cardNumber": "6219861948271034",
+      "iban": "IR410560084280000918472101",
+      "initialBalance": 86000000,
+      "createdAtJalali": "1405/01/10"
+    },
+    {
+      "id": "acc-3",
+      "bankName": "بانک پاسارگاد",
+      "accountTitle": "حساب معاملات و سرمایه‌گذاری",
+      "accountNumber": "201810482911",
+      "cardNumber": "5022291084729156",
+      "iban": "IR190570020181000482911001",
+      "initialBalance": 31500000,
+      "createdAtJalali": "1405/02/14"
+    }
+  ],
+  "transactions": [
+    {
+      "id": "tx-1",
+      "accountId": "acc-1",
+      "type": "deposit",
+      "amount": 58000000,
+      "category": "حقوق و دستمزد",
+      "dateJalali": "1405/04/01",
+      "description": "واریز حقوق تیرماه ۱۴۰۵"
+    },
+    {
+      "id": "tx-2",
+      "accountId": "acc-1",
+      "type": "withdrawal",
+      "amount": 21500000,
+      "category": "مسکن و اجاره",
+      "dateJalali": "1405/04/04",
+      "description": "اجاره و شارژ ساختمان تیرماه"
+    },
+    {
+      "id": "tx-3",
+      "accountId": "acc-2",
+      "type": "deposit",
+      "amount": 45000000,
+      "category": "درآمد پروژه",
+      "dateJalali": "1405/05/12",
+      "description": "تسویه فاز اول پروژه طراحی وب‌سایت"
+    },
+    {
+      "id": "tx-4",
+      "accountId": "acc-1",
+      "type": "deposit",
+      "amount": 60000000,
+      "category": "حقوق و دستمزد",
+      "dateJalali": "1405/05/01",
+      "description": "واریز حقوق مردادماه ۱۴۰۵"
+    },
+    {
+      "id": "tx-5",
+      "accountId": "acc-3",
+      "type": "withdrawal",
+      "amount": 44800000,
+      "category": "خرید طلا",
+      "dateJalali": "1405/05/18",
+      "description": "خرید ۲٫۴ گرم طلای آنلاین دیجی‌کالا"
+    },
+    {
+      "id": "tx-6",
+      "accountId": "acc-1",
+      "type": "deposit",
+      "amount": 62000000,
+      "category": "حقوق و دستمزد",
+      "dateJalali": "1405/06/01",
+      "description": "واریز حقوق شهریورماه ۱۴۰۵"
+    },
+    {
+      "id": "tx-7",
+      "accountId": "acc-1",
+      "type": "withdrawal",
+      "amount": 29400000,
+      "category": "خوراک و خرید روزمره",
+      "dateJalali": "1405/06/15",
+      "description": "هزینه‌های جاری و خوراک شهریور"
+    },
+    {
+      "id": "tx-8",
+      "accountId": "acc-2",
+      "type": "deposit",
+      "amount": 72000000,
+      "category": "حقوق و دستمزد",
+      "dateJalali": "1405/07/01",
+      "description": "واریز حقوق و پاداش مهرماه"
+    },
+    {
+      "id": "tx-9",
+      "accountId": "acc-1",
+      "type": "withdrawal",
+      "amount": 33200000,
+      "category": "مسکن و اجاره",
+      "dateJalali": "1405/07/05",
+      "description": "اجاره، قبوض و تعمیرات منزل"
+    },
+    {
+      "id": "tx-10",
+      "accountId": "acc-2",
+      "type": "deposit",
+      "amount": 68500000,
+      "category": "درآمد پروژه",
+      "dateJalali": "1405/08/10",
+      "description": "پروژه مشاوره و پیاده‌سازی سیستم فروش"
+    },
+    {
+      "id": "tx-11",
+      "accountId": "acc-3",
+      "type": "withdrawal",
+      "amount": 39600000,
+      "category": "خرید طلا",
+      "dateJalali": "1405/08/19",
+      "description": "خرید ۱٫۸ گرم طلای فیزیکی آب‌شده"
+    },
+    {
+      "id": "tx-12",
+      "accountId": "acc-1",
+      "type": "deposit",
+      "amount": 66000000,
+      "category": "حقوق و دستمزد",
+      "dateJalali": "1405/09/01",
+      "description": "واریز حقوق آذرماه ۱۴۰۵"
+    },
+    {
+      "id": "tx-13",
+      "accountId": "acc-1",
+      "type": "withdrawal",
+      "amount": 26800000,
+      "category": "خوراک و خرید روزمره",
+      "dateJalali": "1405/09/14",
+      "description": "خرید ماهانه، حمل‌ونقل و بیمه خودرو"
+    }
+  ],
+  "goldAssets": [
+    {
+      "id": "gold-1",
+      "kind": "online",
+      "title": "طلای ۱۸ عیار دیجیتال (دیجی‌کالا)",
+      "platformOrSource": "دیجی‌کالا ثروت",
+      "weightGrams": 3.65,
+      "purchasePricePerGram": 18650000,
+      "feeAmount": 340000,
+      "purchaseDateJalali": "1405/05/18",
+      "note": "خرید پلکانی برای پوشش تورم پس‌انداز ماهانه"
+    },
+    {
+      "id": "gold-2",
+      "kind": "online",
+      "title": "طلای آب‌شده آنلاین (میلی)",
+      "platformOrSource": "میلی گلد",
+      "weightGrams": 2.15,
+      "purchasePricePerGram": 21400000,
+      "feeAmount": 230000,
+      "purchaseDateJalali": "1405/07/22",
+      "note": "نگهداری میان‌مدت با نقدشوندگی فوری"
+    },
+    {
+      "id": "gold-3",
+      "kind": "physical",
+      "title": "طلای آب‌شده ۱۸ عیار دارای کد ری‌گیری",
+      "platformOrSource": "بازار بزرگ تهران — سرای زرگرها",
+      "weightGrams": 4.8,
+      "purchasePricePerGram": 19950000,
+      "feeAmount": 950000,
+      "purchaseDateJalali": "1405/06/11",
+      "note": "فاکتور رسمی با عیار ۷۵۰ تاییدشده"
+    },
+    {
+      "id": "gold-4",
+      "kind": "physical",
+      "title": "شمش پارسیان ۱٫۵ گرمی",
+      "platformOrSource": "صرافی معتبر مرکزی",
+      "weightGrams": 1.5,
+      "purchasePricePerGram": 22300000,
+      "feeAmount": 420000,
+      "purchaseDateJalali": "1405/08/19",
+      "note": "نگهداری در صندوق امانات شخصی"
+    }
+  ],
+  "debts": [
+    {
+      "id": "debt-1",
+      "counterparty": "بانک رسالت (وام قرض‌الحسنه)",
+      "title": "قسط معوقه آبان و آذر وام تجهیزات",
+      "totalAmount": 18000000,
+      "paidAmount": 6000000,
+      "dueDateJalali": "1405/09/10",
+      "createdDateJalali": "1405/01/15",
+      "note": "سررسید دهم هر ماه شمسی"
+    },
+    {
+      "id": "debt-2",
+      "counterparty": "شرکت تامین سخت‌افزار پارس",
+      "title": "چک صیادی خرید لپ‌تاپ کاری",
+      "totalAmount": 42000000,
+      "paidAmount": 0,
+      "dueDateJalali": "1405/10/15",
+      "createdDateJalali": "1405/07/15",
+      "note": "ثبت‌شده در سامانه صیاد"
+    },
+    {
+      "id": "debt-3",
+      "counterparty": "آقای رضایی (همکار)",
+      "title": "قرض کوتاه‌مدت شخصی",
+      "totalAmount": 15000000,
+      "paidAmount": 15000000,
+      "dueDateJalali": "1405/08/25",
+      "createdDateJalali": "1405/06/20",
+      "settledDateJalali": "1405/08/22",
+      "note": "تسویه کامل از حساب ملت"
+    }
+  ],
+  "receivables": [
+    {
+      "id": "rec-1",
+      "counterparty": "فروشگاه اینترنتی آریا",
+      "title": "باقیمانده قرارداد پشتیبانی فنی",
+      "totalAmount": 28500000,
+      "receivedAmount": 10000000,
+      "dueDateJalali": "1405/09/05",
+      "createdDateJalali": "1405/07/01",
+      "note": "معوقه — پیگیری با واحد مالی انجام شد"
+    },
+    {
+      "id": "rec-2",
+      "counterparty": "مهندس کریمی",
+      "title": "سهم پروژه طراحی رابط کاربری",
+      "totalAmount": 36000000,
+      "receivedAmount": 0,
+      "dueDateJalali": "1405/10/20",
+      "createdDateJalali": "1405/08/28",
+      "note": "موعد واریز پایان دی‌ماه"
+    },
+    {
+      "id": "rec-3",
+      "counterparty": "آقای محمدی",
+      "title": "فروش مانیتور استودیویی دست‌دوم",
+      "totalAmount": 19000000,
+      "receivedAmount": 19000000,
+      "dueDateJalali": "1405/08/10",
+      "createdDateJalali": "1405/07/25",
+      "settledDateJalali": "1405/08/09",
+      "note": "واریز به حساب سامان"
+    }
+  ],
+  "khumsSettings": {
+    "khumsDateJalali": "1405/12/29",
+    "previousKhumsedCapital": 160000000,
+    "deductibleLivingDebts": 12000000,
+    "exemptAssetsAmount": 25000000,
+    "includeReceivables": true,
+    "includeOnlineGold": true,
+    "includePhysicalGold": true
+  },
+  "inflationSettings": {
+    "basePeriodLabel": "فروردین ۱۴۰۵",
+    "baseGold18Price": 17400000,
+    "baseUsdPrice": 128000,
+    "currentUsdPrice": 178500,
+    "manualGold18Price": null,
+    "digikalaMultiplier": 100
+  },
+  "marketHistory": [
+    {
+      "monthJalali": "1405/01",
+      "monthLabel": "فروردین ۱۴۰۵",
+      "gold18PerGram": 17400000,
+      "usdPrice": 128000,
+      "cashBalanceEstimate": 160000000,
+      "goldGramsHeld": 4.5
+    },
+    {
+      "monthJalali": "1405/03",
+      "monthLabel": "خرداد ۱۴۰۵",
+      "gold18PerGram": 18500000,
+      "usdPrice": 136500,
+      "cashBalanceEstimate": 182000000,
+      "goldGramsHeld": 6.2
+    },
+    {
+      "monthJalali": "1405/05",
+      "monthLabel": "مرداد ۱۴۰۵",
+      "gold18PerGram": 19450000,
+      "usdPrice": 145000,
+      "cashBalanceEstimate": 215000000,
+      "goldGramsHeld": 8.45
+    },
+    {
+      "monthJalali": "1405/07",
+      "monthLabel": "مهر ۱۴۰۵",
+      "gold18PerGram": 21600000,
+      "usdPrice": 159000,
+      "cashBalanceEstimate": 268000000,
+      "goldGramsHeld": 10.6
+    },
+    {
+      "monthJalali": "1405/08",
+      "monthLabel": "آبان ۱۴۰۵",
+      "gold18PerGram": 23100000,
+      "usdPrice": 169000,
+      "cashBalanceEstimate": 295000000,
+      "goldGramsHeld": 12.1
+    },
+    {
+      "monthJalali": "1405/09",
+      "monthLabel": "آذر ۱۴۰۵",
+      "gold18PerGram": 24734000,
+      "usdPrice": 178500,
+      "cashBalanceEstimate": 356200000,
+      "goldGramsHeld": 12.1
+    }
+  ]
+}
